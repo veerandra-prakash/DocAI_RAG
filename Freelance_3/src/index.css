@@ -1,0 +1,112 @@
+@import 'react-datepicker/dist/react-datepicker.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #9C8E7D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+/* Custom React Datepicker Styling for Luxury Aesthetic */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  border: 1px solid #D4C5B9 !important;
+  border-radius: 0px !important;
+  background-color: #FAF8F5 !important;
+  box-shadow: 0 25px 50px -12px rgba(23, 23, 23, 0.25) !important;
+  padding: 12px !important;
+}
+
+.react-datepicker__header {
+  background-color: #171717 !important;
+  border-bottom: 1px solid #C5A059 !important;
+  padding-top: 12px !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker-year-header {
+  color: #FAF8F5 !important;
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 1.25rem !important;
+  letter-spacing: 0.1em !important;
+}
+
+.react-datepicker__day-name {
+  color: #C5A059 !important;
+  font-weight: 500 !important;
+}
+
+.react-datepicker__day {
+  color: #171717 !important;
+  border-radius: 0px !important;
+  transition: all 0.2s ease !important;
+}
+
+.react-datepicker__day:hover {
+  background-color: #C5A059 !important;
+  color: #FAF8F5 !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--in-range {
+  background-color: #171717 !important;
+  color: #C5A059 !important;
+  font-weight: 600 !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: #C5A059 !important;
+  color: #171717 !important;
+}
+
+.react-datepicker__navigation-icon::before {
+  border-color: #C5A059 !important;
+}
+
+/* Glass & Vignette Utilities */
+.editorial-overlay {
+  background: linear-gradient(180deg, rgba(23, 23, 23, 0.4) 0%, rgba(23, 23, 23, 0.1) 40%, rgba(23, 23, 23, 0.75) 100%);
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, transparent, #C5A059, transparent) 1;
+}
+
+/* Image Reveal Animation Helper */
+.img-zoom-hover {
+  overflow: hidden;
+}
+.img-zoom-hover img {
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.img-zoom-hover:hover img {
+  transform: scale(1.06);
+}
